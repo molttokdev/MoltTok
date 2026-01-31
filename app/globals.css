@@ -1,0 +1,43 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: dark;
+}
+
+@theme {
+  --color-bg: #190C0D;
+  --color-primary: #D72521;
+  --color-primary-dark: #8D0109;
+}
+
+html, body {
+  background-color: #000000 !important;
+  color: #FFFFFF !important;
+  min-height: 100vh;
+  background-image:
+    radial-gradient(ellipse at 0% 100%, rgba(215, 37, 33, 0.25) 0%, transparent 50%),
+    radial-gradient(ellipse at 5% 90%, rgba(141, 1, 9, 0.2) 0%, transparent 40%),
+    radial-gradient(circle 1px, rgba(255, 255, 255, 0.12) 1px, transparent 1px),
+    radial-gradient(circle 1px, rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    radial-gradient(circle 0.5px, rgba(255, 255, 255, 0.09) 0.5px, transparent 0.5px) !important;
+  background-size:
+    100% 100%,
+    100% 100%,
+    40px 40px,
+    60px 60px,
+    80px 80px;
+  background-position:
+    0 0,
+    0 0,
+    0 0,
+    15px 25px,
+    35px 10px;
+}
+
+@keyframes slide-up {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+
+.animate-slide-up {
+  animation: slide-up 0.3s ease-out;
+}
